@@ -3,16 +3,22 @@
 Team: Micaiah MacKenzie (backend), Ricky Wooten (frontend), John Dries (frontend and testing)
 Presenting: Thursday, December 10, 2026 · 10 minutes total
 
-## Draft for review (v9, December 8)
+## Final version (December 8)
 
-- [Read the slides (PDF)](Community%20Library%20Presentation%20v9.pdf): opens right here on GitHub
-- [Download the PowerPoint](Community%20Library%20Presentation%20v9.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
+- [Read the slides (PDF)](Community%20Library%20Presentation%20%28final%29.pdf): opens right here on GitHub
+- [Download the PowerPoint](Community%20Library%20Presentation%20%28final%29.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
 
 ## Status
 
 All three of us have now contributed our stories. There are no placeholders left in the deck. Thanks, Ricky (transcript, PR #3) and Micaiah (backend summary and README fixes, backend PR #1)!
 
-**One step left before the final version:** John has reviewed and approved Micaiah's backend PR #1. Once Micaiah merges it, slide 8 will count 4 pull requests.
+Micaiah merged the reviewed backend PR #1, so this is the **final version**. **Each of us uploads this same deck to Canvas before 5:30 PM on Thursday, December 10.**
+
+## What changed since v9
+
+- **Slide 3:** lists every pull request: Micaiah's backend PR #1 (README fixes, reviewed by John), Ricky's PRs #1 (screens) and #3 (transcript), and John's PR #2
+- **Slide 8:** the diagram now shows both repositories, each with its own main line, and all 4 pull requests. The footnote says Micaiah's backend PR was the first reviewed by a teammate before merging.
+- **Slide 5 speaker notes:** Micaiah's line now says the changes got teammate feedback before merging
 
 ## What changed since v7
 
