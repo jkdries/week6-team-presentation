@@ -3,10 +3,11 @@
 Team: Micaiah MacKenzie (backend), Ricky Wooten (frontend), John Dries (frontend and testing)
 Presenting: Thursday, December 10, 2026 · 10 minutes total
 
-## Final version (December 8)
+## Final version: v10 (December 8)
 
 - [Read the slides (PDF)](Community%20Library%20Presentation%20%28final%29.pdf): opens right here on GitHub
 - [Download the PowerPoint](Community%20Library%20Presentation%20%28final%29.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
+- [Read the speaker notes (PDF)](Community%20Library%20Presentation%20v10%20-%20Speaker%20Notes.pdf): each slide with its presenter and notes underneath, good for practicing your part
 
 ## Status
 
