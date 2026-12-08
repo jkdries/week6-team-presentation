@@ -3,40 +3,28 @@
 Team: Micaiah MacKenzie (backend), Ricky Wooten (frontend), John Dries (frontend and testing)
 Presenting: Thursday, December 10, 2026 · 10 minutes total
 
-## Draft for review (v6, December 8)
+## Draft for review (v7, December 8)
 
-- [Read the slides (PDF)](Community%20Library%20Presentation%20v6.pdf): opens right here on GitHub
-- [Download the PowerPoint](Community%20Library%20Presentation%20v6.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
+- [Read the slides (PDF)](Community%20Library%20Presentation%20v7.pdf): opens right here on GitHub
+- [Download the PowerPoint](Community%20Library%20Presentation%20v7.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
 
-## Still needed from Micaiah: your Claude transcript
+## Status
 
-Thanks, Ricky! Your transcript (PR #3) is now on slide 7.
+All three of us have now contributed our stories. There are no placeholders left in the deck. Thanks, Ricky (transcript, PR #3) and Micaiah (backend summary and README fixes, backend PR #1)!
 
-Professor Diaz asked us to focus on **where we got stuck and how Claude helped us get unstuck**. Two places in the deck are still waiting, shown as **orange italic text**:
+**One step left before the final version:** John reviews Micaiah's backend PR #1, and Micaiah merges it. Slides 5, 8 and 10 then change from "for review" to "reviewed", and slide 8 counts 4 pull requests.
 
-| Slide | What's needed | From |
-|---|---|---|
-| 5. Getting the backend running on Windows | One or two problems you hit and how they were fixed | **Micaiah** |
-| 11. Where we got stuck, and what we learned | One "stuck and unstuck" story | **Micaiah** |
+## What changed since v6
 
-To make a transcript, open Claude Code in your repo folder and paste:
-
-> Save a transcript of our conversations about this project to docs/claude-transcript.md. Start it with a short list of where we got stuck and how we fixed it. Leave out any passwords or keys. Then commit it on a new branch, open a PR, and give me the link.
-
-Or just post your one or two stories in our group chat.
-
-## What changed since v3
-
-- **New slide 7:** "Where Ricky got stuck, and how Claude helped," from Ricky's transcript
-- **Slide 8:** now counts 3 pull requests merged
-- **Slide 10:** notes that Ricky's Mac ran the backend on the first try, and John's Mac was set up differently
-- **Slide 11:** third lesson is now "Every computer is different"
-- **Every slide:** a "Presenter:" label at the bottom right
-- **Speaker notes:** timings updated for the new slide
+- **Slide 4:** more careful wording about the API documentation. FastAPI generates it from the running code, and we still test the behavior. Micaiah's speaking draft is in the notes.
+- **Slide 5:** now "Where Micaiah got stuck, and what changed," with Micaiah's two stories (the class demo in our folder, and "working on Windows wasn't the whole test"). It credits the AI tools Micaiah used: ChatGPT, Codex and Grok.
+- **Slide 8:** the honest note now says the backend's README fixes are in a pull request for review
+- **Slide 10:** footnote updated to match
+- **Slide 11:** no placeholder. The third lesson is now Micaiah's: "Working on one computer isn't the whole test."
 
 ## Please review
 
-1. Check your own slides and speaker notes: Micaiah, slides 4 and 5; Ricky, slides 6 to 9.
+1. Check your own slides and speaker notes: Micaiah, slides 4 and 5; Ricky, slides 6 to 9. Speaker notes include your suggested words.
 2. Reply in the group chat with changes, using slide numbers ("Slide 7: ...").
 3. Ideally by **Wednesday, December 9**, so we can rehearse and everyone can upload the same deck to Canvas before 5:30 PM Thursday.
 
