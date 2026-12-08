@@ -3,16 +3,20 @@
 Team: Micaiah MacKenzie (backend), Ricky Wooten (frontend), John Dries (frontend and testing)
 Presenting: Thursday, December 10, 2026 · 10 minutes total
 
-## Draft for review (v7, December 8)
+## Draft for review (v9, December 8)
 
-- [Read the slides (PDF)](Community%20Library%20Presentation%20v7.pdf): opens right here on GitHub
-- [Download the PowerPoint](Community%20Library%20Presentation%20v7.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
+- [Read the slides (PDF)](Community%20Library%20Presentation%20v9.pdf): opens right here on GitHub
+- [Download the PowerPoint](Community%20Library%20Presentation%20v9.pptx): includes speaker notes on every slide, with who speaks, how long, and what to say
 
 ## Status
 
 All three of us have now contributed our stories. There are no placeholders left in the deck. Thanks, Ricky (transcript, PR #3) and Micaiah (backend summary and README fixes, backend PR #1)!
 
-**One step left before the final version:** John reviews Micaiah's backend PR #1, and Micaiah merges it. Slides 5, 8 and 10 then change from "for review" to "reviewed", and slide 8 counts 4 pull requests.
+**One step left before the final version:** John has reviewed and approved Micaiah's backend PR #1. Once Micaiah merges it, slide 8 will count 4 pull requests.
+
+## What changed since v7
+
+- **Slides 5, 8 and 10:** Micaiah's README fixes are now described as a pull request that John reviewed and approved
 
 ## What changed since v6
 
